@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DL Chocolatier</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<!-- HEADER / MENÚ -->
+<header class="menu">
+
+    <div class="logo">DL Chocolatier</div>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#nosotros">NOSOTROS</a></li>
+            <li><a href="#productos">PRODUCTOS</a></li>
+            <li><a href="#contacto">CONTACTO</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main>
+
+<!-- SECCIÓN INICIO -->
+<section id="inicio" class="banner">
+
+    <img src="banner.jpg.jpg" alt="Banner DL Chocolatier" class="imagen-banner">
+
+    <div class="contenido-banner">
+
+        <h1>DL Chocolatier</h1>
+
+        <p>
+        En DL Chocolatier creemos que el chocolate es mucho más que un dulce.
+        Es una experiencia, una emoción y una forma de expresar cariño en cada
+        detalle. Nuestro propósito es crear productos que combinen sabor,
+        creatividad y presentación para convertir cada momento en algo especial.
+        </p>
+
+        <a href="#productos" class="boton">Conocer nuestros productos</a>
+
+    </div>
+
+</section>
+
+<!-- SECCIÓN NOSOTROS -->
+<section id="nosotros" class="seccion">
+
+<h2>Sobre Nosotros</h2>
+
+<div class="contenedor-nosotros">
+
+    <!-- MISIÓN -->
+    <div class="card-nosotros">
+
+        <h3>🌟 Misión</h3>
+
+        <p>
+        En DL Chocolatier nos dedicamos a la elaboración y comercialización
+        de chocolates rellenos de alta calidad, combinando creatividad,
+        sabor y presentación en cada producto.
+        </p>
+
+        <p>
+        Buscamos ofrecer experiencias únicas a nuestros clientes a través
+        de chocolates innovadores, con empaques originales y personalizables
+        que transmitan emociones y conviertan cada ocasión en un momento
+        especial.
+        </p>
+
+    </div>
+
+    <!-- VISIÓN -->
+    <div class="card-nosotros">
+
+        <h3>🚀 Visión</h3>
+
+        <p>
+        Ser reconocidos en los próximos años como una marca destacada
+        en el mercado de chocolates artesanales, reconocida por la calidad
+        de sus productos, la innovación en sus sabores y la originalidad
+        de sus empaques.
+        </p>
+
+        <p>
+        Aspiramos a expandir nuestra presencia en el mercado y consolidarnos
+        como una empresa que no solo ofrece chocolates, sino experiencias
+        memorables que conectan a las personas.
+        </p>
+
+    </div>
+
+    <!-- OBJETIVOS -->
+    <div class="card-nosotros">
+
+        <h3>🎯 Objetivos</h3>
+
+        <p><strong>Objetivo general</strong></p>
+
+        <p>
+        Desarrollar y posicionar DL Chocolatier como una empresa innovadora
+        en la fabricación y comercialización de chocolates rellenos,
+        ofreciendo productos de alta calidad.
+        </p>
+
+        <ul>
+
+        <li>✔ Elaborar chocolates con ingredientes de calidad.</li>
+        <li>✔ Diseñar empaques creativos y personalizados.</li>
+        <li>✔ Ofrecer variedad de sabores y presentaciones.</li>
+        <li>✔ Construir una marca reconocida por su originalidad.</li>
+        <li>✔ Fomentar un ambiente de trabajo positivo y creativo.</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- SECCIÓN PRODUCTOS -->
+<section id="productos" class="seccion">
+
+<h2>Productos y Servicios</h2>
+
+<p>
+En DL Chocolatier ofrecemos chocolates artesanales elaborados con dedicación
+y creatividad. Cada producto está diseñado para brindar una experiencia
+especial a través de sus sabores, su presentación y la posibilidad de
+personalización para diferentes ocasiones.
+</p>
+
+<table class="tabla-productos">
+
+<tr>
+
+<td>
+<img src="chocolate2.png" alt="Chocolate relleno artesanal">
+<p>Chocolate relleno artesanal</p>
+</td>
+
+<td>
+<img src="chocolate1.png" alt="Chocolate personalizado">
+<p>Chocolate personalizado</p>
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+<img src="chocolate3.png" alt="Chocolate de temporada">
+<p>Chocolates de temporada</p>
+</td>
+
+<td>
+<img src="chocolate4.png" alt="Chocolates para eventos">
+<p>Chocolates para eventos</p>
+</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- SECCIÓN CONTACTO -->
+<section id="contacto" class="seccion">
+
+<h2>Contáctanos</h2>
+
+<p>
+Si deseas obtener más información sobre nuestros productos o realizar
+pedidos personalizados para eventos o fechas especiales, puedes
+comunicarte con nosotros a través de los siguientes medios:
+</p>
+
+<p><strong>Teléfono:</strong> 315 370 6410</p>
+<p><strong>Dirección:</strong> Bogotá, Colombia</p>
+<p><strong>Correo electrónico:</strong> dlchocolatier@email.com</p>
+
+<!-- FORMULARIO -->
+<div class="contenedor-formulario">
+
+    <h3>Envíanos un mensaje</h3>
+
+    <form action="mailto:dlchocolatier@email.com" method="post">
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="asunto">Asunto:</label>
+        <input type="text" id="asunto" name="asunto" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+        <button type="submit">Enviar datos</button>
+
+    </form>
+
+</div>
+
+<!-- ENLACES FUNCIONALES -->
+<div class="enlaces">
+
+    <h3>Nuestras Redes Sociales</h3>
+
+    <a href="https://www.instagram.com/" target="_blank">
+        Instagram
+    </a>
+
+    <a href="https://www.facebook.com/" target="_blank">
+        Facebook
+    </a>
+
+    <a href="https://www.whatsapp.com/" target="_blank">
+        WhatsApp
+    </a>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<p>© 2026 DL Chocolatier - Todos los derechos reservados</p>
+<p>Desarrollado por: Danna López</p>
+
+</footer>
+
+</body>
+</html>

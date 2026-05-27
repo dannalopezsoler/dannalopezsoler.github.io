@@ -1,0 +1,382 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* VARIABLES DE COLOR */
+
+:root{
+    --marron:#5a3e36;
+    --lila:#c3a6d1;
+    --menta:#77ffc2;
+    --azul:#b5d9e8;
+    --azul-bebe:#81c0ff;
+    --blanco:#ffffff;
+    --gris:#f4f4f4;
+}
+
+/* ESTILOS GENERALES */
+
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background-color:var(--gris);
+    color:#333;
+}
+
+/* HEADER Y MENÚ */
+
+.menu{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:linear-gradient(to right, var(--lila), var(--azul-bebe));
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:var(--blanco);
+    font-size:24px;
+    font-weight:600;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    margin:0;
+    padding:0;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:var(--blanco);
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:var(--menta);
+}
+
+/* BANNER PRINCIPAL */
+
+.banner{
+    position:relative;
+    height:520px;
+    overflow:hidden;
+}
+
+.imagen-banner{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* TEXTO SOBRE EL BANNER */
+
+.contenido-banner{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    background-color:rgba(90,62,54,0.75);
+    padding:40px;
+    text-align:center;
+    color:var(--blanco);
+    width:70%;
+    border-radius:15px;
+}
+
+.contenido-banner h1{
+    font-size:42px;
+    color:var(--lila);
+}
+
+.contenido-banner p{
+    font-size:16px;
+    line-height:1.6;
+}
+
+/* BOTÓN */
+
+.boton{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 35px;
+    background-color:var(--menta);
+    color:var(--marron);
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.boton:hover{
+    background-color:var(--lila);
+    color:var(--blanco);
+}
+
+/* SECCIONES GENERALES */
+
+.seccion{
+    background-color:var(--blanco);
+    margin:40px auto;
+    padding:50px;
+    width:80%;
+    border-radius:15px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.seccion h2{
+    text-align:center;
+    color:var(--marron);
+    margin-bottom:25px;
+}
+
+.seccion h3{
+    color:var(--marron);
+    margin-top:20px;
+}
+
+.seccion p{
+    line-height:1.6;
+}
+
+.seccion ul{
+    margin-top:10px;
+}
+
+.seccion li{
+    margin-bottom:8px;
+}
+
+/* TARJETAS */
+
+.contenedor-nosotros{
+display:flex;
+gap:25px;
+margin-top:30px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.card-nosotros{
+
+background:var(--blanco);
+padding:25px;
+border-radius:35px;
+width:460px;
+box-shadow:0 7px 18px rgba(0,0,0,0.15);
+transition:0.3s;
+
+}
+
+.card-nosotros:hover{
+
+transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(143, 97, 97, 0.2);
+
+}
+
+.card-nosotros h3{
+
+color:var(--marron);
+margin-bottom:10px;
+
+}
+
+.card-nosotros p{
+
+font-size:14px;
+line-height:1.6;
+
+}
+
+.card-nosotros ul{
+
+margin-top:10px;
+padding-left:20px;
+
+}
+
+.card-nosotros li{
+
+margin-bottom:6px;
+
+}
+
+/* TABLA PRODUCTOS */
+
+.tabla-productos{
+    width:100%;
+    margin-top:20px;
+    text-align:center;
+}
+
+.tabla-productos td{
+    padding:20px;
+}
+
+.tabla-productos img{
+    width:200px;
+    height:300px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.tabla-productos img:hover{
+    transform:scale(1.05);
+}
+
+.tabla-productos p{
+    margin-top:10px;
+    font-weight:500;
+}
+
+/* CONTACTO */
+
+#contacto p{
+    text-align:center;
+    font-size:16px;
+}
+
+/* FORMULARIO */
+
+.contenedor-formulario{
+    background-color:#eef7f7;
+    padding:35px;
+    margin-top:40px;
+    border-radius:15px;
+    width:70%;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.contenedor-formulario h3{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:600;
+    color:var(--marron);
+}
+
+input,
+textarea{
+    padding:12px;
+    border:2px solid #d8d8d8;
+    border-radius:8px;
+    font-family:'Poppins', sans-serif;
+    font-size:15px;
+}
+
+input:focus,
+textarea:focus{
+    outline:none;
+    border-color:var(--lila);
+}
+
+button{
+    margin-top:25px;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background-color:#0a6d1b;
+    color:var(--blanco);
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background-color:var(--marron);
+}
+
+/* ENLACES */
+
+.enlaces{
+    text-align:center;
+    margin-top:40px;
+}
+
+.enlaces a{
+    display:inline-block;
+    margin:10px;
+    text-decoration:none;
+    background-color:var(--azul-bebe);
+    color:var(--blanco);
+    padding:12px 20px;
+    border-radius:25px;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.enlaces a:hover{
+    background-color:var(--lila);
+}
+
+/* FOOTER */
+
+.footer{
+    background-color:var(--marron);
+    color:var(--blanco);
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+.footer p{
+    margin:5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+.menu{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul{
+    flex-direction:column;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.contenido-banner{
+    width:90%;
+}
+
+.seccion{
+    width:90%;
+    padding:25px;
+}
+
+.tabla-productos img{
+    width:150px;
+    height:150px;
+}
+
+.contenedor-formulario{
+    width:90%;
+    padding:20px;
+}
+
+}
